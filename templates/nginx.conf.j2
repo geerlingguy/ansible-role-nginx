@@ -2,6 +2,9 @@ user  {{ nginx_user }};
 
 error_log  {{ nginx_error_log }};
 pid        {{ nginx_pidfile }};
+{% if __nginx_modules_include is defined and (__nginx_modules_include | dirname) not in (nginx_extra_conf_options | default('', true)) %}
+include    {{ __nginx_modules_include }};
+{% endif %}
 
 {% block worker %}
 worker_processes  {{ nginx_worker_processes }};
