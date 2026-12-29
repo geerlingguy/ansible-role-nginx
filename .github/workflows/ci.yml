@@ -42,7 +42,8 @@ jobs:
       matrix:
         distro:
           - rockylinux9
-          - ubuntu2204
+          - ubuntu2404
+          - ubuntu2604
           - debian12
 
     steps:
