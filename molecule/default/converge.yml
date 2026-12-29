@@ -3,7 +3,7 @@
   hosts: all
 
   vars:
-    nginx_use_ppa: true
+    nginx_ppa_use: true
     nginx_remove_default_vhost: true
     nginx_vhosts:
       - server_name: "test.dev"
