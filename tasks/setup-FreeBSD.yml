@@ -1,6 +1,7 @@
 ---
 - name: Update pkg cache.
-  command: pkg update -f
+  command: pkg update
+  changed_when: false
   environment:
     ASSUME_ALWAYS_YES: "yes"
   tags: ['skip_ansible_lint']
