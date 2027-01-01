@@ -7,3 +7,4 @@ nginx_pidfile: /run/nginx.pid
 nginx_vhost_path: /etc/nginx/sites-enabled
 nginx_default_vhost_path: /etc/nginx/sites-enabled/default
 __nginx_user: "www-data"
+__nginx_modules_include: /etc/nginx/modules-enabled/*.conf
